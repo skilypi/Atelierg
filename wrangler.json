@@ -1,5 +1,5 @@
 {
-  "name": "atelier-gravstyle-3d",
+  "name": "ateliergravstyle",
   "main": "worker.js",
   "compatibility_date": "2026-05-15",
   "workers_dev": true,
